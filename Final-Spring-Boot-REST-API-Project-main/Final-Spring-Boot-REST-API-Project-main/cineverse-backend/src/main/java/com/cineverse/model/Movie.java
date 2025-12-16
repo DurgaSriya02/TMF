@@ -1,0 +1,1 @@
+package com.cineverse.model; public class Movie {}

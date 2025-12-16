@@ -1,0 +1,1 @@
+package com.cineverse.repository; public interface CineMovieRepository {}
