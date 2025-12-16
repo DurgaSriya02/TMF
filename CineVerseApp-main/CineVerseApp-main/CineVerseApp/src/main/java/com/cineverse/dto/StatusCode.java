@@ -1,0 +1,1 @@
+package com.cineverse.dto; public enum StatusCode { SUCCESS, FAILURE }

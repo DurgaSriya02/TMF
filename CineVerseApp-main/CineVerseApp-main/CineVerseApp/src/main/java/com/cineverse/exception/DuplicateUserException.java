@@ -1,0 +1,1 @@
+package com.cineverse.exception; public class DuplicateUserException extends Exception {}
